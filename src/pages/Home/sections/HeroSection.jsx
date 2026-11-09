@@ -83,7 +83,7 @@ const HeroSection = () => {
                 <p className="text-text-muted">Stock Fish • Ogbono • Egusi • Crawfish • Kpomo • Beans • Palm Oil • Tuwo Rice</p>
               </div>
               <img
-                src="https://i.postimg.cc/sXS1PQhN/spring.jpg"
+                src="https://i.postimg.cc/rF040DDn/Whats-App-Image-2026-11-02-at-12-20-26.jpg"
                 alt="Naans Spring Enterprise - Quality Foodstuff Products including Stock Fish, Ogbono, Egusi, Crawfish, Kpomo, Beans, Palm Oil and Tuwo Rice"
                 className="w-full h-full object-cover absolute inset-0"
                 loading="eager"

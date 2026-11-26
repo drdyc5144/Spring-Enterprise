@@ -1,6 +1,3 @@
-// Product data for Naans Spring Enterprise
-// This data can be easily replaced with an API in future versions
-
 export const products = [
   {
     id: 1,
@@ -61,7 +58,7 @@ export const products = [
     description:
       "Premium quality dried ogbono seeds in mudu measurement. Perfect for preparing traditional Nigerian ogbono soup. Rich in nutrients and flavor.",
     category: "Soup Ingredients",
-    price: 9000,
+    price: 11000,
     image: "https://i.postimg.cc/1thk9XYj/Egono.jpg",
     images: ["https://i.postimg.cc/1thk9XYj/Egono.jpg"],
     available: true,
@@ -96,7 +93,7 @@ export const products = [
     description:
       "High-quality melon seeds in mudu measurement. Essential for preparing delicious Nigerian egusi soup. Rich in protein and healthy oils.",
     category: "Soup Ingredients",
-    price: 3500,
+    price: 5500,
     image: "https://i.postimg.cc/FsCshbb8/egusii.jpg",
     images: ["https://i.postimg.cc/FsCshbb8/egusii.jpg"],
     available: true,
@@ -112,7 +109,7 @@ export const products = [
     description:
       "Premium dried crayfish, finely ground. Adds rich flavor and nutrients to soups, stews, and sauces.",
     category: "Soup Ingredients",
-    price: 9500,
+    price: 9000,
     image: "https://i.postimg.cc/7PXWRKDJ/crafish.jpg",
     images: ["https://i.postimg.cc/7PXWRKDJ/crafish.jpg"],
     available: true,

@@ -125,7 +125,7 @@ export const products = [
     description:
       "Premium dried crayfish - large size. Adds rich flavor and nutrients to soups, stews, and sauces.",
     category: "Soup Ingredients",
-    price: 74000,
+    price: 68000,
     image: "https://i.postimg.cc/P59JYQ8q/large.jpg",
     images: ["https://i.postimg.cc/P59JYQ8q/large.jpg"],
     available: true,
